@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formulario Participa</title>
+  <title>Participemos por una comunidad más limpia, justa y unida.</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <main>
     <section class="contenedor">
-      <h1>Formulario Participa</h1>
+      <h1>Participemos por una comunidad más limpia, justa y unida.</h1>
 
       <p>
-        Este formulario permite recoger propuestas, ideas o necesidades de la comunidad.
-        La información será usada únicamente con fines de participación y organización comunitaria.
+        Esta encuesta nos permitirá recopilar opiniones y propuestas para mejorar nuestro entorno, para que juntos podamos construir un lugar más limpio y crear una comunidad más justa y unida. Tus ideas son valiosas y nos ayudarán a la formación de espacios y políticas publicas que beneficien a todos. Responde preguntas como: ¿Qué proyectos crees que necesita nuestra comunidad? ¿Qué opinas de los espacios que se han instalado para los niños, jóvenes y adultos mayores? ¿Cómo podríamos contribuir para tener espacios mas limpios? ¿Qué hace falta para tener una comunidad más unida?.
+¡Gracias por tu aporte! 
       </p>
 
-      <form>
+      <form action="https://formspree.io/f/xdayqzbw" method="post">
         <div class="campo">
           <label for="nombre">Nombre</label>
           <input 
@@ -28,11 +28,11 @@
         </div>
 
         <div class="campo">
-          <label for="propuesta">Propuesta o mensaje</label>
+          <label for="propuesta">Propuesta u opinión.</label>
           <textarea 
             id="propuesta" 
             name="propuesta" 
-            placeholder="Escribe tu propuesta para la comunidad"></textarea>
+            placeholder="Escribe tu propuesta o tu opinión para mejorar nuestros espacios públicos y nuestra comunidad"></textarea>
         </div>
 
         <div class="campo">
@@ -44,11 +44,11 @@
             placeholder="Este campo es opcional">
         </div>
 
-        <div class="campo">
+        <div class="check">
           <label>
-            <input type="checkbox" name="consentimiento">
-            Acepto que mi información sea usada únicamente para fines de participación comunitaria.
+          Acepto que mi información sea usada únicamente para fines de participación comunitaria.
           </label>
+        <input type="checkbox" id="consentimiento  name="consentimiento">
         </div>
 
         <button type="submit">Enviar participación</button>
