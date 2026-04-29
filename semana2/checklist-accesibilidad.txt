@@ -1,35 +1,35 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Ana Sofía Rodríguez Carvajal 
+Fecha: 28/ Abril/b2026 
+Nombre de la rama: ana_sofia_rodriguez_carvajal
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: Sí, el título además de recalcar la búsqueda de participación de la ciudadanía, también explica el objetivo del mismo.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: Sí, desde el título se empieza a explicar el objetivo de dicho formulario, asimismo, en el párrafo siguiente, se amplía la finalidad de cada respuesta.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: Sí, es bastante visible cada etiqueta, lo que facilita la participación.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: Sí, utilicé un lenguaje bastante acertado y comprensible para todos, además, añadí preguntas que faciliten la forma de responder, para que no solo sea útil y fácil de entender para los participantes, sino también, tenga utilidad cada respuesta para nosotros.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Sí, los datos requeridos son de total utilidad, uno, para tener conocimiento de quién participa, y dos, para tener su contacto en caso de requerir mayor información o mejor interacción con dicha persona.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Sí, ya que además de ser amplio, está sobre colores que permiten la visibilidad de los usuarios.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Sí, posee un checklist acompañado de un texto que concientiza sobre el uso de datos personales y el uso de la información brindada con fines de participación comunitaria.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Sí, el texto específica que la información será enviada.
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: Sí, posee un lenguaje claro, además de una estructura fácil de utilizar y comprender, con una paleta de colores que permiten una correcta visualización.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Permitiría una participación sin necesidad de conexión WiFi, para que personas que habitan en lugares remotos donde no hay conexión a Internet, puedan participar en asuntos de su comunidad, además de un botón que le permita a unos usuarios compartir a más personas.
